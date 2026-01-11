@@ -1,0 +1,131 @@
+:root {
+  --bg-main: #F6EEDC;
+  --text-main: #1F4F45;
+  --text-soft: rgba(31, 79, 69, 0.75);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Page layout */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 40px 100px;
+}
+
+/* Hero */
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  margin: 0 0 14px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+/* Grid */
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 70px;
+}
+
+/* Card base */
+.film-card {
+  padding: 30px 26px 34px;
+  border-radius: 20px;
+  line-height: 1.65;
+  transition: transform 0.25s ease;
+}
+
+.film-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Title */
+.film-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+/* Quote text */
+.film-card p {
+  margin: 0;
+  font-size: 15.5px;
+  font-style: italic;
+  color: rgba(31, 79, 69, 0.85);
+}
+
+/* -----------------------
+   Color system (final)
+------------------------ */
+
+/* Home Alone */
+.warm {
+  background-color: #EFE2C9;
+}
+
+/* Paddington */
+.warm-soft {
+  background-color: #E6D6B8;
+}
+
+/* Charlie and the Chocolate Factory */
+.dreamy {
+  background-color: #DDE6EB;
+}
+
+/* The Polar Express */
+.dreamy-deep {
+  background-color: #CBD7DE;
+}
+
+/* Heidi */
+.nature {
+  background-color: #E2E6DB;
+}
+
+/* Love Actually */
+.romance {
+  background-color: #E4D2D6;
+}
+
+/* Contribution section */
+.contribute {
+  text-align: center;
+  margin-top: 110px;
+  font-size: 16px;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.contribute-button {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background-color: #E9A95B;
+  color: #3B2F1D;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.contribute-button:hover {
+  background-color: #E0A14A;
+}
